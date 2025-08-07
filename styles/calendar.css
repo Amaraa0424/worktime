@@ -1,0 +1,30 @@
+.react-calendar {
+  width: 100%;
+  border: none;
+  font-family: inherit;
+  font-size: 0.875rem;
+  background: white;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+.react-calendar__tile {
+  min-width: 3rem;
+  min-height: 3rem;
+  padding: 0.75rem 0.5rem;
+  font-size: 1.15rem;
+  border-radius: 0.75rem;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+.react-calendar__tile:enabled:hover,
+.react-calendar__tile:enabled:focus {
+  background: #dbeafe;
+  color: #1d4ed8;
+  box-shadow: 0 0 0 2px #3b82f6;
+}
+.react-calendar__tile--active {
+  background: #3b82f6 !important;
+  color: white !important;
+  font-weight: bold;
+  box-shadow: 0 0 0 2px #1e40af;
+}
